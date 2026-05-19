@@ -26,6 +26,9 @@ export const metadata: Metadata = {
   description: siteConfig.description,
   keywords: [
     'Aura Landmark',
+    'Biolexa',
+    'Biolexa by Aura Landmark',
+    'Aura Landmark Biolexa',
     'Kasauli real estate',
     'Himachal Pradesh property',
     'real estate investment India',
@@ -94,6 +97,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     '@type': 'RealEstateAgent',
     name: siteConfig.name,
     legalName: siteConfig.legalName,
+    alternateName: ['Biolexa', 'Biolexa by Aura Landmark'],
     url: siteConfig.url,
     logo: `${siteConfig.url}/logo.png`,
     description: siteConfig.description,
@@ -108,6 +112,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       postalCode: siteConfig.address.pin,
       addressCountry: 'IN'
     },
+    brand: siteConfig.brands.map((b) => ({
+      '@type': 'Brand',
+      name: b.name,
+      description: b.description
+    })),
+    subOrganization: siteConfig.brands.map((b) => ({
+      '@type': 'Organization',
+      name: b.name,
+      parentOrganization: { '@type': 'Organization', name: siteConfig.legalName },
+      description: b.description
+    })),
     sameAs: [
       siteConfig.social.facebook,
       siteConfig.social.instagram,
@@ -123,6 +138,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="canonical" href={siteConfig.url} />
         <meta name="geo.region" content="IN-HP" />
         <meta name="geo.placename" content="Kasauli, Solan" />
+        <meta
+          name="business:brand"
+          content="Biolexa is a division of Aura Landmark"
+        />
+        <meta property="og:see_also" content="Biolexa by Aura Landmark" />
+        <meta
+          property="article:publisher"
+          content="Aura Landmark (also operating as Biolexa)"
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(orgLd) }}

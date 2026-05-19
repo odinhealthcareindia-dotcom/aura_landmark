@@ -31,6 +31,23 @@ export default function TermsPage() {
         the Site.
       </p>
 
+      <h2>Our Brands &amp; Trade Names</h2>
+      <p>
+        <strong>Aura Landmark</strong> operates under multiple customer-facing
+        brand and trade names. In particular, <strong>&quot;BioLexa (Aura)&quot;</strong>{' '}
+        is a wellness, hospitality and lifestyle division of Aura Landmark and
+        is used as a brand / display name on customer-facing channels,
+        including but not limited to our official{' '}
+        <strong>WhatsApp Business </strong> account, social media pages,
+        marketing communications, and managed-residence offerings. References
+        in these Terms to &quot;Aura Landmark&quot;, &quot;we&quot;,
+        &quot;us&quot;, or &quot;our&quot; therefore include the Biolexa
+        division and any communications you receive from us under the Biolexa
+        display name. The legal entity behind both names is{' '}
+        <strong>{siteConfig.legalName}</strong>, with its registered office at
+        the address set out above.
+      </p>
+
       <h2>1. Use of the Site</h2>
       <p>
         The Site is provided for informational and marketing purposes related
@@ -57,11 +74,12 @@ export default function TermsPage() {
       <h2>3. Intellectual Property</h2>
       <p>
         All content on the Site — including text, graphics, logos, images,
-        designs, software, and the &quot;Aura Landmark&quot; trade name and
-        marks — is owned by or licensed to Aura Landmark and is protected under
-        the Copyright Act, 1957 and the Trade Marks Act, 1999. You may not
-        reproduce, modify, distribute, or commercially exploit any content
-        without our prior written consent.
+        designs, software, and the &quot;Aura Landmark&quot; and{' '}
+        &quot;BioLexa (Aura)&quot; trade names, brand names and marks — is owned by or
+        licensed to Aura Landmark and is protected under the Copyright Act,
+        1957 and the Trade Marks Act, 1999. You may not reproduce, modify,
+        distribute, or commercially exploit any content without our prior
+        written consent.
       </p>
 
       <h2>4. No Investment Advice</h2>

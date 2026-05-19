@@ -21,6 +21,7 @@ const IMPORTANT_LINKS = [
 const GENERAL_INFO = [
   { label: 'Schedule a Call', href: '/contact' },
   { label: 'Contact us', href: '/contact' },
+  { label: 'Biolexa (our brand)', href: '/biolexa' },
   { label: 'Privacy Policy', href: '/privacy' },
   { label: 'Terms of Service', href: '/terms' }
 ];
@@ -67,9 +68,20 @@ export function Footer() {
           />
         </div>
 
-        <div className="mt-10 flex flex-col items-start justify-between gap-6 border-t border-ink-100 pt-6 sm:flex-row sm:items-center">
+        <div className="mt-10 rounded-xl border border-ink-100 bg-white px-5 py-4 text-xs leading-relaxed text-ink-500">
+          <strong className="text-ink-700">BioLexa (Aura)</strong> is a wellness,
+          hospitality and lifestyle division of {siteConfig.legalName} and is
+          the official display name used by us on{' '}
+          <strong className="text-ink-700">WhatsApp Business </strong> and other
+          customer-facing channels. Both &quot;Aura Landmark&quot; and
+          &quot;BioLexa (Aura)&quot; refer to the same legal entity registered at the
+          address above.
+        </div>
+
+        <div className="mt-6 flex flex-col items-start justify-between gap-6 border-t border-ink-100 pt-6 sm:flex-row sm:items-center">
           <p className="text-xs text-ink-500">
             © {new Date().getFullYear()} {siteConfig.legalName}. All rights reserved.
+            &nbsp;·&nbsp; Also operating as <strong>Biolexa</strong>.
           </p>
           <div className="flex items-center gap-5 text-sm text-ink-600">
             <Link href={siteConfig.social.facebook} aria-label="Facebook" className="hover:text-ink-800">

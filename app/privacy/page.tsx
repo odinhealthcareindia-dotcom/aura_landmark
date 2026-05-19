@@ -23,6 +23,18 @@ export default function PrivacyPage() {
       </p>
 
       <p>
+        Aura Landmark also operates under the brand name{' '}
+        <strong>&quot;BioLexa (Aura)&quot;</strong> for its wellness, hospitality and
+        lifestyle division. Communications you receive from us — including via
+        our official <strong>WhatsApp Business</strong> account, email,
+        telephone, social media, or any other customer-facing channel — may be
+        sent under the Aura Landmark name, the Biolexa display name, or both.
+        Both names refer to the same legal entity,{' '}
+        <strong>{siteConfig.legalName}</strong>, and this Privacy Policy
+        applies in full to your interactions with either brand.
+      </p>
+
+      <p>
         This Policy is published in compliance with the Information Technology
         Act, 2000, the Information Technology (Reasonable Security Practices
         and Procedures and Sensitive Personal Data or Information) Rules, 2011,
